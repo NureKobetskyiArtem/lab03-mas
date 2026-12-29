@@ -1,0 +1,11 @@
+id,system,steps,card_issues,triage_issues,severity,severity_ok,priority,priority_ok,drafts,stop_reason,llm_calls,tokens,seconds
+R1,team,7,0,0,S3,False,P2,False,1,approved,4,3018,224.72
+R1,solo,6,0,0,S2,True,P2,False,1,single call,1,977,131.97
+R2,team,7,0,0,S2,True,P2,True,1,approved,4,2921,186.37
+R2,solo,4,0,0,-,False,-,False,1,needs_info,1,993,124.7
+R3,team,7,0,0,S3,True,P2,True,1,approved,4,2681,176.15
+R3,solo,6,0,0,S2,False,P2,True,1,single call,1,979,125.85
+R4,team,4,0,0,S5,True,P2,False,1,approved,4,2290,157.83
+R4,solo,3,0,0,-,False,-,False,1,needs_info,1,860,99.38
+R5,team,2,0,0,-,True,-,True,1,needs_info,4,2002,140.77
+R5,solo,0,0,0,-,True,-,True,1,needs_info,1,799,98.1
