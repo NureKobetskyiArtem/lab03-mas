@@ -1,0 +1,60 @@
+    0.0s  triage_team     intake@1           ok
+ 103.14s  reproducer      reproducer@1       -
+ 103.14s  triage_team     card_check@1       ok
+ 130.46s  classifier      classifier@1       -
+ 159.84s  impact_analyst  impact_analyst@1   -
+ 159.84s  triage_team     assessments@1      -
+ 224.71s  triage_lead     triage_lead@1      -
+ 224.71s  triage_team     gate@1             publish
+ 224.72s  triage_team     publish@1          -
+{'id': 'R1', 'system': 'team', 'steps': 7, 'card_issues': 0, 'triage_issues': 0, 'severity': 'S3', 'severity_ok': False, 'priority': 'P2', 'priority_ok': False, 'drafts': 1, 'stop_reason': 'approved', 'llm_calls': 4, 'tokens': 3018, 'seconds': 224.72}
+ 131.96s  solo            solo@1             -
+{'id': 'R1', 'system': 'solo', 'steps': 6, 'card_issues': 0, 'triage_issues': 0, 'severity': 'S2', 'severity_ok': True, 'priority': 'P2', 'priority_ok': False, 'drafts': 1, 'stop_reason': 'single call', 'llm_calls': 1, 'tokens': 977, 'seconds': 131.97}
+    0.0s  triage_team     intake@1           ok
+  79.38s  reproducer      reproducer@1       -
+  79.39s  triage_team     card_check@1       ok
+ 105.39s  classifier      classifier@1       -
+ 131.73s  impact_analyst  impact_analyst@1   -
+ 131.73s  triage_team     assessments@1      -
+ 186.37s  triage_lead     triage_lead@1      -
+ 186.37s  triage_team     gate@1             publish
+ 186.37s  triage_team     publish@1          -
+{'id': 'R2', 'system': 'team', 'steps': 7, 'card_issues': 0, 'triage_issues': 0, 'severity': 'S2', 'severity_ok': True, 'priority': 'P2', 'priority_ok': True, 'drafts': 1, 'stop_reason': 'approved', 'llm_calls': 4, 'tokens': 2921, 'seconds': 186.37}
+  124.7s  solo            solo@1             -
+{'id': 'R2', 'system': 'solo', 'steps': 4, 'card_issues': 0, 'triage_issues': 0, 'severity': '-', 'severity_ok': True, 'priority': '-', 'priority_ok': True, 'drafts': 1, 'stop_reason': 'needs_info', 'llm_calls': 1, 'tokens': 993, 'seconds': 124.7}
+    0.0s  triage_team     intake@1           ok
+  73.18s  reproducer      reproducer@1       -
+  73.19s  triage_team     card_check@1       ok
+  95.51s  classifier      classifier@1       -
+ 117.76s  impact_analyst  impact_analyst@1   -
+ 117.76s  triage_team     assessments@1      -
+ 176.15s  triage_lead     triage_lead@1      -
+ 176.15s  triage_team     gate@1             publish
+ 176.15s  triage_team     publish@1          -
+{'id': 'R3', 'system': 'team', 'steps': 7, 'card_issues': 0, 'triage_issues': 0, 'severity': 'S3', 'severity_ok': True, 'priority': 'P2', 'priority_ok': True, 'drafts': 1, 'stop_reason': 'approved', 'llm_calls': 4, 'tokens': 2681, 'seconds': 176.15}
+ 125.85s  solo            solo@1             -
+{'id': 'R3', 'system': 'solo', 'steps': 6, 'card_issues': 0, 'triage_issues': 0, 'severity': 'S2', 'severity_ok': False, 'priority': 'P2', 'priority_ok': True, 'drafts': 1, 'stop_reason': 'single call', 'llm_calls': 1, 'tokens': 979, 'seconds': 125.85}
+    0.0s  triage_team     intake@1           ok
+  59.98s  reproducer      reproducer@1       -
+  59.98s  triage_team     card_check@1       ok
+  85.97s  impact_analyst  impact_analyst@1   -
+ 109.06s  classifier      classifier@1       -
+ 109.07s  triage_team     assessments@1      -
+ 157.83s  triage_lead     triage_lead@1      -
+ 157.83s  triage_team     gate@1             publish
+ 157.83s  triage_team     publish@1          -
+{'id': 'R4', 'system': 'team', 'steps': 4, 'card_issues': 0, 'triage_issues': 0, 'severity': 'S5', 'severity_ok': True, 'priority': 'P2', 'priority_ok': False, 'drafts': 1, 'stop_reason': 'approved', 'llm_calls': 4, 'tokens': 2290, 'seconds': 157.83}
+  99.38s  solo            solo@1             -
+{'id': 'R4', 'system': 'solo', 'steps': 3, 'card_issues': 0, 'triage_issues': 0, 'severity': '-', 'severity_ok': False, 'priority': '-', 'priority_ok': True, 'drafts': 1, 'stop_reason': 'needs_info', 'llm_calls': 1, 'tokens': 860, 'seconds': 99.38}
+    0.0s  triage_team     intake@1           ok
+   47.1s  reproducer      reproducer@1       -
+   47.1s  triage_team     card_check@1       ok
+  68.43s  classifier      classifier@1       -
+  89.66s  impact_analyst  impact_analyst@1   -
+  89.66s  triage_team     assessments@1      -
+ 140.76s  triage_lead     triage_lead@1      -
+ 140.76s  triage_team     gate@1             needs_info
+ 140.76s  triage_team     publish@1          -
+{'id': 'R5', 'system': 'team', 'steps': 2, 'card_issues': 0, 'triage_issues': 0, 'severity': '-', 'severity_ok': True, 'priority': '-', 'priority_ok': True, 'drafts': 1, 'stop_reason': 'needs_info', 'llm_calls': 4, 'tokens': 2002, 'seconds': 140.77}
+  98.09s  solo            solo@1             -
+{'id': 'R5', 'system': 'solo', 'steps': 0, 'card_issues': 0, 'triage_issues': 0, 'severity': '-', 'severity_ok': True, 'priority': '-', 'priority_ok': True, 'drafts': 1, 'stop_reason': 'needs_info', 'llm_calls': 1, 'tokens': 799, 'seconds': 98.1}

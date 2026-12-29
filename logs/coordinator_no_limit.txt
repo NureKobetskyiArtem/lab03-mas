@@ -1,0 +1,17 @@
+  91.06s  coordinator     coordinator@1      -
+ 128.91s  severity_expert severity_expert@1  -
+ 199.59s  reproduction_expert reproduction_expert@1 -
+ 260.15s  impact_expert   impact_expert@1    -
+ 260.15s  coordinator     coordinator@1      -
+ 361.26s  coordinator     coordinator@1      -
+{'id': 'K1', 'repeat': 1, 'needed': ['reproduction_expert', 'severity_expert', 'impact_expert'], 'experts': ['reproduction_expert', 'severity_expert', 'impact_expert'], 'exact': True, 'llm_calls': 5, 'tokens': 4534, 'seconds': 361.26}
+   87.0s  coordinator     coordinator@1      -
+  132.6s  reproduction_expert reproduction_expert@1 -
+ 205.13s  impact_expert   impact_expert@1    -
+ 224.47s  severity_expert severity_expert@1  -
+ 224.47s  severity_expert severity_expert@1  -
+ 321.45s  coordinator     severity_expert@1  -
+ 373.39s  reproduction_expert reproduction_expert@1 -
+ 394.25s  severity_expert severity_expert@1  -
+ 394.26s  severity_expert severity_expert@1  -
+ 453.43s  impact_expert   impact_expert@1    -
